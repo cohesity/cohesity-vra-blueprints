@@ -17,9 +17,9 @@ The **Cohesity vRealize Orchestrator (vRO)** Plugin provides self-service workfl
 
 ## <a name="platforms"></a> Supported Platforms: :white_check_mark:
 
-The latest release (v2.7.2) supports:
+The latest release (v2.7.3) supports:
 
-- **VMware Cloud Foundation (VCF) 9.1**: VCF Automation and VCF Operations Orchestrator 9.1 (supported from v2.7.2)
+- **VMware Cloud Foundation (VCF) 9.1**: VCF Automation and VCF Operations Orchestrator 9.1 (supported from v2.7.3)
 - **VMware vRealize Automation / vRealize Orchestrator 8.x**
 
 ## <a name="features"></a> Features: :bulb:
